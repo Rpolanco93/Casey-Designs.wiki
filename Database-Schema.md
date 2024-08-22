@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/34435e9e-8d90-4c95-b9c1-359480447c04)
+![image](https://github.com/user-attachments/assets/a7e95d39-fa89-442e-9267-f2104e52be34)
 
 ## `Users`
 
