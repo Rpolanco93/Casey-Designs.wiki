@@ -23,6 +23,13 @@ Acceptance Criteria
 # Account Page
 As a logged in user, I want to see a page that has a menu with the options to view all of my products, categories, and reviews. Thus providing me with a centralized hub for all my data.
 
+Acceptance Criteria
+* The account page will be available via the profile drop down menu
+* Upon access, the user will be directed to a page with a sub menu to the left showing options for their products, categories.
+
+** Bonus - Reviews on account page
+> if time permits, I will add a section to show all of the user's reviews for quick access to edit/delete them.
+
 # Home Page
 As a user, I want to see a home page with random products, so that I may choose what to view.
 
