@@ -90,14 +90,6 @@ This page will display an 'About Me' section that will display a picture of the 
 
 * `GET /`
 
-## `/products/:product_id`
-
-### Product Detail Page
-
-This page displays the specific details of a product, including it's images, list date, pricing, category, and all of the products review data. The user is able to view the product details, add a product to their favorites, and add a product to their cart. If the user has purchased the product already, the user will have the information to leave a review for the product or edit/delete an existing review if the user has not done so.
-
-* `GET /products/:product_id`
-
 ## `/products`
 
 ### View All Products page
@@ -105,7 +97,15 @@ This page displays the specific details of a product, including it's images, lis
 This page will display all the products and have the categories to the left of it for specific shopping options
 
 * `GET /products`
-* `GET /categories
+* `GET /categories`
+
+## `/products/:product_id`
+
+### Product Detail Page
+
+This page displays the specific details of a product, including it's images, list date, pricing, category, and all of the products review data. The user is able to view the product details, add a product to their favorites, and add a product to their cart. If the user has purchased the product already, the user will have the information to leave a review for the product or edit/delete an existing review if the user has not done so.
+
+* `GET /products/:product_id`
 
 ## `/special-order`
 
