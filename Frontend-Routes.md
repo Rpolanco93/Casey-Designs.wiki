@@ -90,13 +90,6 @@ This page will display an 'About Me' section that will display a picture of the 
 
 * `GET /`
 
-## `/categories/category_id`
-
-### Individual Category page
-> This page will only display products from this category
-
-* `GET /categories/:category_id`
-
 ## `/products/:product_id`
 
 ### Product Detail Page
@@ -105,6 +98,27 @@ This page displays the specific details of a product, including it's images, lis
 
 * `GET /products/:product_id`
 
+## `/products`
+
+### View All Products page
+
+This page will display all the products and have the categories to the left of it for specific shopping options
+
+* `GET /products`
+* `GET /categories
+
+## `/special-order`
+
+### submit a contact form to request a special order
+
+This page will allow visitors to request a specific order by submitting a contact form 
+
+## `/products/category/category_id`
+
+### Individual Category page
+> This page will only display products from this category
+
+* `GET /categories/:category_id`
 
 ## `/products/:product_id/review-form`
 
