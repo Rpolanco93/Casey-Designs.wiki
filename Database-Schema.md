@@ -10,7 +10,6 @@
 | last_name         | string    | not null                  |
 | username          | string    | not null, unique          |
 | email             | string    | not null, unique          |
-| type              | string    | not null                  |
 | hashed_password   | string    | not null                  |
 | created_at        | timestamp | not null                  |
 | updated_at        | timestamp | not null                  |
@@ -20,6 +19,32 @@
 * `Users` has many `Favorites` associations
 * `Users` has many `Reviews` associations
 * `Users` has many `PastOrders` associations
+* `Users` has many `UserRoles` associations
+
+## `UserRoles`
+
+| column name       | data type | details                   |
+|-------------------|-----------|---------------------------|
+| user_id           | integer   | not null, primary key     |
+| role_id.          | string    | not null                  |
+| created_at        | timestamp | not null                  |
+
+
+* `UserRoles` has many `Users` associations
+* `UserRoles` has many `Roles` associations
+
+## `Roles`
+
+| column name       | data type | details                   |
+|-------------------|-----------|---------------------------|
+| id                | integer   | not null, primary key     |
+| name              | string    | not null                  |
+| description.      | string    | not null                  |
+| created_at        | timestamp | not null                  |
+| updated_at        | timestamp | not null                  |
+
+
+* `Roles` has many `UserRoles` associations
 
 ## `Products`
 
