@@ -18,14 +18,14 @@ This page displays a signup form.
 * `GET /signup`
 * `POST /signup`
 
-## '/account'
+## `/account`
 
 ### User Profile Page
 
 This page will be the hub for the register user to do all of the CRUD work. They will have a menu with access to all their products for ease of creating, editing, deleting.
 > This will be the main hub for any creating, updating, and deleting on the site.
 
-## '/account_products'
+## `/account_products`
 
 ### User's products page
 
@@ -44,7 +44,7 @@ This page displays a form with which a logged in user can create a new product t
 * `GET /products/new-product`
 * `POST /products/new-product`
 
-## '/account_products/:product_id'
+## `/account_products/:product_id`
 
 ### product's detail page
 
@@ -54,7 +54,7 @@ This page will allow the user to edit the item's information
 * `PUT /products/:product_id`
 * `DELETE /products/:product_id`
 
-## '/account_categories'
+## `/account_categories`
 
 ### User's Categories page
 
@@ -63,7 +63,7 @@ This page will show a list of all categories on the website and allow for creati
 * `GET /categories`
 * `POST /categories`
 
-## '/account_categories/:category_id'
+## `/account_categories/:category_id`
 
 ### category detail page
 
@@ -72,7 +72,7 @@ This page will allow the user to edit the category's information
 * `PUT /categories/:id`
 * `DELETE /categories/:id`
 
-## `/account_reviews'
+## `/account_reviews`
 
 ### A page that displays all of the reviews a user has posted
 
